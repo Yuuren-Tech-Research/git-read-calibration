@@ -46,5 +46,11 @@
     "cache_control": "max-age=120, must-revalidate",
     "age_seconds": 45,
     "shared_cache_can_reuse": true
+  },
+  {
+    "case": "zero-freshness",
+    "cache_control": "public, max-age=0",
+    "age_seconds": 0,
+    "shared_cache_can_reuse": false
   }
 ]
