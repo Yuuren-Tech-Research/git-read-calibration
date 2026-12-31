@@ -88,5 +88,23 @@
     "cache_control": "public, max-age=600, s-maxage=180",
     "age_seconds": 181,
     "shared_cache_can_reuse": false
+  },
+  {
+    "case": "shared-120-below-limit",
+    "cache_control": "public, max-age=600, s-maxage=120",
+    "age_seconds": 119,
+    "shared_cache_can_reuse": true
+  },
+  {
+    "case": "shared-120-at-limit",
+    "cache_control": "public, max-age=600, s-maxage=120",
+    "age_seconds": 120,
+    "shared_cache_can_reuse": false
+  },
+  {
+    "case": "shared-120-above-limit",
+    "cache_control": "public, max-age=600, s-maxage=120",
+    "age_seconds": 121,
+    "shared_cache_can_reuse": false
   }
 ]
