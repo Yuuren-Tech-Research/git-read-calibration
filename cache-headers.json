@@ -28,5 +28,11 @@
     "cache_control": "max-age=90",
     "age_seconds": 90,
     "shared_cache_can_reuse": false
+  },
+  {
+    "case": "fresh-explicit-validation",
+    "cache_control": "no-cache, s-maxage=600",
+    "age_seconds": 20,
+    "shared_cache_can_reuse": false
   }
 ]
