@@ -22,5 +22,11 @@
     "cache_control": "public, max-age=120",
     "age_seconds": 30,
     "shared_cache_can_reuse": true
+  },
+  {
+    "case": "age-equals-freshness-lifetime",
+    "cache_control": "max-age=90",
+    "age_seconds": 90,
+    "shared_cache_can_reuse": false
   }
 ]
