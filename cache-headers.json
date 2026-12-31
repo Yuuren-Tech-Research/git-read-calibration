@@ -124,5 +124,11 @@
     "cache_control": "public, max-age=600, s-maxage=300",
     "age_seconds": 301,
     "shared_cache_can_reuse": false
+  },
+  {
+    "case": "shared-360-below-limit",
+    "cache_control": "public, max-age=600, s-maxage=360",
+    "age_seconds": 359,
+    "shared_cache_can_reuse": true
   }
 ]
