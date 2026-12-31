@@ -256,5 +256,11 @@
     "cache_control": "public, max-age=120, s-maxage=30",
     "age_seconds": 119,
     "shared_cache_can_reuse": false
+  },
+  {
+    "case": "shared-smaxage-30-overrides-120-age-120",
+    "cache_control": "public, max-age=120, s-maxage=30",
+    "age_seconds": 120,
+    "shared_cache_can_reuse": false
   }
 ]
