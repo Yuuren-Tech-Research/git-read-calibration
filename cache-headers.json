@@ -166,5 +166,11 @@
     "cache_control": "public, no-store, max-age=300",
     "age_seconds": 5,
     "shared_cache_can_reuse": false
+  },
+  {
+    "case": "shared-no-cache",
+    "cache_control": "public, no-cache, max-age=300",
+    "age_seconds": 5,
+    "shared_cache_can_reuse": false
   }
 ]
