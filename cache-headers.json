@@ -34,5 +34,11 @@
     "cache_control": "no-cache, s-maxage=600",
     "age_seconds": 20,
     "shared_cache_can_reuse": false
+  },
+  {
+    "case": "shared-lifetime-is-shorter",
+    "cache_control": "max-age=600, s-maxage=30",
+    "age_seconds": 45,
+    "shared_cache_can_reuse": false
   }
 ]
