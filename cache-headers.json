@@ -178,5 +178,11 @@
     "cache_control": "public, must-revalidate, max-age=300",
     "age_seconds": 5,
     "shared_cache_can_reuse": true
+  },
+  {
+    "case": "shared-proxy-revalidate-fresh",
+    "cache_control": "public, proxy-revalidate, max-age=300",
+    "age_seconds": 5,
+    "shared_cache_can_reuse": true
   }
 ]
