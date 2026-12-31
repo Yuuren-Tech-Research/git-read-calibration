@@ -16,5 +16,11 @@
     "cache_control": "private, max-age=300",
     "age_seconds": 15,
     "shared_cache_can_reuse": false
+  },
+  {
+    "case": "fresh-by-max-age",
+    "cache_control": "public, max-age=120",
+    "age_seconds": 30,
+    "shared_cache_can_reuse": true
   }
 ]
